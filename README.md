@@ -33,7 +33,8 @@ Energy Efficiency
 
 👥 Team Members
 
-Team Name: BIOLOGIC BUILDERS Charmi Goel , Sonakshi Gupta , Arti Kumari , Harsh Kumar , Ashirvad Kumar
+Team Name: BIOLOGIC BUILDERS 
+Team Members: Charmi Goel , Sonakshi Gupta , Arti Kumari , Harsh Kumar , Ashirvad Kumar
 
 🏆 Experience
 
