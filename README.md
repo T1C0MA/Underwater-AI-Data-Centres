@@ -3,6 +3,7 @@ Exploring the concept of Underwater Data Centers for Generative AI Infrastructur
 
 🌊 Generative AI – Underwater Data Centers
 An Innovative Approach to Sustainable AI Infrastructure
+
 📌 About the Project
 This project explores the concept of placing data centers underwater to support the growing computational demands of Generative AI.
 
@@ -14,6 +15,7 @@ Understand the growing infrastructure demands of Generative AI.
 Investigate innovative cooling approaches.
 Explore potential energy efficiency and sustainability benefits.
 Understand the challenges of underwater infrastructure.
+
 💡 Our Concept
 Our project explores how underwater environments could potentially be used for hosting data center infrastructure, with particular attention to cooling, energy consumption, and environmental considerations.
 
@@ -23,6 +25,7 @@ Underwater Data Centers problems and solutions
 Data Center Cooling
 Sustainable Computing
 Energy Efficiency
+
 👥 Team Members
 Team Name: BIOLOGIC BUILDERS Charmi Goel , Sonakshi Gupta , Arti Kumari , Harsh Kumar , Ashirvad Kumar
 
@@ -33,6 +36,7 @@ This was our first ever college project. It gave us an opportunity to explore an
 Project Presentation
 Project Poster
 Project Diagrams and Visuals and Stimulation
+
 🔮 Future Scope
 Further research into underwater data center infrastructure.
 Study long-term environmental impacts.
