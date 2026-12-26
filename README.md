@@ -56,10 +56,10 @@ Investigate practical implementation challenges.
 
 🌊 Underwater Data Center – Working Model
 
-🚀 Open Interactive 3D Working Model
+🚀 [Open Interactive 3D Working Model](https://goelcharmi.github.io/Under-Water-AI-Data-Centers-/)
 
 ⚙️ Project Simulation
 
-🔬 Click Here to Explore Project Simulation
+🔬 [Click Here to Explore Project Simulation](https://goelcharmi.github.io/Under-Water-AI-Data-Centers-/Project_Stimulation.html)
 
 Made with curiosity and teamwork by BIOLOGIC BUILDERS.
